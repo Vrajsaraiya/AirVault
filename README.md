@@ -1,16 +1,113 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# AirVault
 
-Currently, two official plugins are available:
+A modern omnichannel HVAC spare parts e-commerce platform for **Advanced Air Parts Pty Ltd**, designed to simplify trade purchasing and streamline HVAC parts distribution across Australia.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About the Project
 
-## React Compiler
+Advanced Air Parts Pty Ltd is based in Guildford, NSW, Australia, and supplies residential, commercial, and industrial HVAC spare parts to licensed Australian tradespeople.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+AirVault aims to modernise traditional ordering processes through a digital commerce platform that supports self-service ordering, trade pricing, and streamlined dispatch.
 
-## Expanding the ESLint configuration
+## Key Capabilities
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Product Catalogue:** Browse HVAC spare parts and related products.
+- **Trade Pricing:** Support trade-focused purchasing.
+- **Omnichannel Experience:** Designed for web and mobile access.
+- **Order Management:** Simplify the ordering process.
+- **Shipping Integration:** Support Australia Post and StarTrack dispatch workflows.
+
+## Technology Stack
+
+### Frontend
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS
+- Vite
+- Lucide React
+
+### Planned Platform Technologies
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+- JWT Authentication
+
+## Current Development Focus
+
+**Shared Layout Components**
+
+- Responsive Header and Navigation
+- Footer
+- Reusable Button
+- Reusable Input
+- Reusable Modal
+- Sticky Contact Button
+
+## Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+│   ├── layout/
+│   │   ├── Header.jsx
+│   │   ├── Footer.jsx
+│   │   ├── StickyCallButton.jsx
+│   │   └── MainLayout.jsx
+│   └── ui/
+│       ├── Button.jsx
+│       ├── Input.jsx
+│       └── Modal.jsx
+├── data/
+│   └── navigation.js
+├── pages/
+│   └── Home.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Vrajsaraiya/AirVault.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd AirVault
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Project Information
+
+**Company:** Advanced Air Parts Pty Ltd  
+**Location:** Guildford, NSW 2161, Australia  
+**Project:** AirVault  
+**Development:** Internship Project
+
+---
+
+*AirVault — Simplifying HVAC trade supply.*
